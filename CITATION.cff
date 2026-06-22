@@ -1,0 +1,29 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: Taxonomia das Limitações da RPA
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: 'Izaque Dione '
+    family-names: Nunes
+    email: izaque.nunes@inf.ufrgs.br
+    name-particle: Izaque
+    affiliation: UFRGS
+    orcid: 'https://orcid.org/0009-0005-5127-5009'
+  - given-names: Lucineia Heloisa
+    family-names: Thom
+    email: lucineia@inf.ufrgs.br
+    orcid: 'https://orcid.org/0000-0002-0620-9302'
+    affiliation: UFRGS
+repository-code: 'https://github.com/IzaqueNunes/taxonomia'
+abstract: >-
+  This code was used to cluster the taxonomy of RPA
+  limitations
+keywords:
+  - RPA limitations
+  - Taxonomy
+date-released: '2025-09-09'
